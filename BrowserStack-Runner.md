@@ -56,8 +56,25 @@ Each browser object may contain the following properties:
 
 For desktop platforms, `os`, `os_version`, `browser`, `browser_version` are to be supplied. A special value of `latest` is supported for `browser_version`, which will use the latest stable version.
 
+```json
+{
+      "browser": "ie",
+      "browser_version": "10.0",
+      "os": "Windows",
+      "os_version": "8"
+}
+```
+
 For mobile platforms, `os`, `os_version` and `device` parameters are to be supplied.
 
+```json
+{
+      "os": "ios",
+      "os_version": "7.0",
+      "browser": "Mobile Safari",
+      "device": "iPhone 5S"
+}
+```
 
 ### How It Works
 
@@ -80,13 +97,11 @@ Mobile emulators, especially Android, can take a while to boot up. This requires
 In case you need to supply proxy configuration to BrowserStack Local, you may set the `proxy` property:
 
 ```json
-{
-  "proxy": {
+"proxy": {
       "host": "localhost",
       "port": 3128,
       "username": "foo",
       "password": "bar"
-  }
 }
 ```
 
